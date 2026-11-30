@@ -1,0 +1,52 @@
+Css (cascading style sheet)
+------------------------------------
+
+1. css stands for cascading style sheet.
+2. it was developed and maintain by w3c org.
+3. by using css you can design and style the webpages.
+4. working with css no need special software.
+5. css current version css3.
+6. css extension is .css
+
+How many ways write the css code?(FAQ)
+---------------------------------------------
+1.inline css
+2.internal css
+3.external css
+
+inline css means write the css code inside html element
+using "style" attribute called as inline css.
+
+internal css means write the css code inside html 
+page using <style> tag  called as internal css.
+
+
+external css means write the css code in separate file called
+as external css.
+that file should connect html page using <link> tag.
+
+
+
+Selectors
+=========================
+
+css selectors are used to select html elements
+based on their name,id,class,attribute ,relation etc............
+
+css selectors are divided into five types
+------------------------------------------------
+1. simple selectors
+2. relational selectors
+3. pseudo-element selectors
+4. pseudo-class selectors
+5. attribute selectors
+
+
+
+simple selectors
+-------------------------
+simple selectors are used to select the element based on
+their name,id,class.
+
+
+
